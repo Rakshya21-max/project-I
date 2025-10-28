@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Report a dog — RescueTails</title>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="Report.css" />
+	</head>
+	<body>
+		<main class="page-wrap">
+			<div class="report-card">
+				<a class="back" href="Landingpage.html">⤺</a>
+				<div class="logo">🐾</div>
+				<h1>Report a dog</h1>
+				<p class="lead">Help to find a shelter for paws</p>
+
+				<form class="report-form" action="#" method="post" enctype="multipart/form-data">
+					<label class="field">
+						<div class="label">Browse a picture</div>
+						<div class="input-inline">
+							<input type="file" name="picture" accept="image/*" />
+							<button type="button" class="btn-icon">⌗</button>
+						</div>
+					</label>
+
+					<label class="field">
+						<div class="label">location</div>
+						<div class="input-inline">
+							<input type="text" name="location" placeholder="enter the location" />
+							<button type="button" class="btn-icon">📍</button>
+						</div>
+					</label>
+
+					<label class="field">
+						<div class="label">Description</div>
+						<textarea name="description" placeholder="Describe the condition of dog..."></textarea>
+					</label>
+
+					<label class="field">
+						<div class="label">email</div>
+						<input type="email" name="email" placeholder="enter your email" />
+					</label>
+
+					<div class="submit-row">
+						<button class="btn primary wide" type="submit">Report a dog</button>
+					</div>
+				</form>
+
+			</div>
+		</main>
+	</body>
+</html>
+
